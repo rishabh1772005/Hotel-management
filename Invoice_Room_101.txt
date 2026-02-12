@@ -1,0 +1,19 @@
+========================================
+           HOTEL HAVEN INVOICE          
+========================================
+Booking ID:     HH20253530
+Room Number:    101
+Guest Name:     rish
+Type: Premium / AC / Double
+----------------------------------------
+Room Charge:    INR 8400.00
+Food Bill:      INR 0.00
+Subtotal:       INR 8400.00
+Discount:      -INR 0.00
+Tax (GST):     +INR 1512.00
+----------------------------------------
+GRAND TOTAL:    INR 9912.00
+----------------------------------------
+Payment Mode:   Card
+Thank you for staying with us!
+========================================
